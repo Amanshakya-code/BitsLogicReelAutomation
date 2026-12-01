@@ -25,6 +25,11 @@ Every morning it finds viral outlier Shorts in your niche, extracts winning hook
 
 > **Full Setup Manual:** See [`WORKFLOW_SETUP_GUIDE.pdf`](WORKFLOW_SETUP_GUIDE.pdf) or [`SETUP.md`](SETUP.md) for step-by-step instructions.
 
+
+## Optional FFmpeg Reel Renderer
+
+For a simple reel made from one background image or video, an audio track, and optional subtitles, use [`render_reel.py`](render_reel.py). See [`FFMPEG_RENDERER.md`](FFMPEG_RENDERER.md) for setup and examples. This utility runs independently from the scheduled content pipeline.
+
 ---
 
 ## Entire Workflow Diagram
